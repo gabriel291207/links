@@ -1,11 +1,26 @@
 h1{
     text-align: center;
-
+    color: white;
+    background-color: black;
+    border-radius: 100px;
+    font-size: 20pt;    
 }
 body{
-    background-color: brown;
-    color: white;
+    background-color: white;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 a{
-    
+    color: blue;
+    display: block;
+    margin: 20px;
+    font-size: 15px;
+    text-align: center;
+}
+img{
+    border-radius: 50px;
+    width: 100%;
 }
